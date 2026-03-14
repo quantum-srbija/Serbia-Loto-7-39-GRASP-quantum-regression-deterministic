@@ -25,7 +25,7 @@ import pandas as pd
 import warnings
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 
-df = pd.read_csv('/Users/4c/Desktop/GHQ/data/loto7hh_4580_k21.csv')
+df = pd.read_csv('/data/loto7hh_4580_k21.csv')
 print()
 print(df)
 print()
@@ -57,7 +57,7 @@ from qiskit.quantum_info import Statevector, Pauli
 # Konstante i putanje
 # =========================
 
-CSV_PATH = "/Users/4c/Desktop/GHQ/data/loto7hh_4580_k21.csv"
+CSV_PATH = "/data/loto7hh_4580_k21.csv"
 
 SEED = 39
 np.random.seed(SEED)
@@ -263,7 +263,7 @@ def main():
     print()
     """
     Predikcija sledeće kombinacije (GRASP + kvantna regresija, deterministički):
-    (2, 8, 10, 22, 23, 33, 34)
+    (2, 8, x, y, z, 33, 34)
     """
 
     print()
